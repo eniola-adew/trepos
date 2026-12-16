@@ -1,13 +1,14 @@
 [project]
 name = "github-trending-cli"
 version = "0.1.0"
-description = "Add your description here"
+description = "CLI application that talks to GitHub API and shows the trending repositories"
 readme = "README.md"
 authors = [
     { name = "eniola-adew" }
 ]
 requires-python = ">=3.14"
 dependencies = [
+    "click>=8.5.1",
     "httpx2>=2.18.1",
     "requests>=2.34.2",
 ]

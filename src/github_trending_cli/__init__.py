@@ -1,10 +1,11 @@
 import asyncio
 from datetime import datetime, timedelta
+from typing import Any
 
 import httpx2
 
 
-async def fetch_repos(limit: int, duration: int):
+async def fetch_repos(limit: int, duration: int) -> Any:
     since = (datetime.now() - timedelta(days=duration)).strftime("%Y-%m-%d")
     query = f"stars:>1000 created:>{since}"
     async with httpx2.AsyncClient() as client:
